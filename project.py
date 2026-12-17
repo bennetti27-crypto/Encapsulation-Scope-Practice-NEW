@@ -1,3 +1,7 @@
 class ScoreBoard:
     def __init(self):
-        pass
+        self.score = []
+    def get_score(self):
+        
+    def set_score(self, score):
+        
